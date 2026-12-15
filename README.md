@@ -21,14 +21,16 @@ warning  .env:9  OLD_API_URL is in .env but missing from .env.example (add it so
 
 ## Install
 
+Requires Python 3.9 or newer.
+
 ```bash
-pip install envcheck-cli
+pip install git+https://github.com/MAR1-1ST/envcheck@v0.1.0
 ```
 
-or run it straight from GitHub without installing anything permanent:
+or run it once without installing it permanently:
 
 ```bash
-pipx run --spec git+https://github.com/MAR1-1ST/envcheck envcheck
+pipx run --spec git+https://github.com/MAR1-1ST/envcheck@v0.1.0 envcheck
 ```
 
 ## What it checks
