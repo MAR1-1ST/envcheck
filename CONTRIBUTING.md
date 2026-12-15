@@ -5,7 +5,7 @@ Thanks for helping. Bug reports, new secret patterns and docs fixes are all welc
 ## Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/envcheck.git
+git clone https://github.com/MAR1-1ST/envcheck.git
 cd envcheck
 python -m pip install -e ".[dev]"
 python -m pytest

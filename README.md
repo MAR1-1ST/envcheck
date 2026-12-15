@@ -28,7 +28,7 @@ pip install envcheck-cli
 or run it straight from GitHub without installing anything permanent:
 
 ```bash
-pipx run --spec git+https://github.com/YOUR_USERNAME/envcheck envcheck
+pipx run --spec git+https://github.com/MAR1-1ST/envcheck envcheck
 ```
 
 ## What it checks
@@ -91,7 +91,7 @@ Stop real secrets from being committed in the template on every pull request:
 
 ```yaml
 - uses: actions/checkout@v4
-- uses: YOUR_USERNAME/envcheck@v0.1.0
+- uses: MAR1-1ST/envcheck@v0.1.0
   with:
     mode: example-only
 ```
@@ -99,7 +99,7 @@ Stop real secrets from being committed in the template on every pull request:
 Or check that a deploy job has every variable it needs:
 
 ```yaml
-- uses: YOUR_USERNAME/envcheck@v0.1.0
+- uses: MAR1-1ST/envcheck@v0.1.0
   with:
     mode: environ
     args: --allow-empty SENTRY_DSN

@@ -36,3 +36,8 @@ packages = ["src/envcheck"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/MAR1-1ST/envcheck"
+Issues = "https://github.com/MAR1-1ST/envcheck/issues"
+Changelog = "https://github.com/MAR1-1ST/envcheck/blob/main/CHANGELOG.md"
